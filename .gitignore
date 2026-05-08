@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# FAISS Indexes and Maps (Generated files)
+*.bin
+*.json
+
+# App Outputs and User Data
+outputs/
+photos/
+*.wav
+
+# Build artifacts
+build/
+dist/
+*.spec
